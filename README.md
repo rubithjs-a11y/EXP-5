@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | Rubith J S | **Reg. No.:** | 26013038|
+| **Name:** | **M MOHAMMED AFZAL KHAN**| **Reg. No.:** | 26016688|
 |---|---|---|---|
 | **Date:** |23-11-2026 | **Batch / Section:** | |
 
